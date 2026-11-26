@@ -6,7 +6,6 @@ authors = ["Frank Denis <github@pureftpd.org>"]
 keywords = ["time", "clock", "monotonic", "timestamp", "duration"]
 readme = "README.md"
 license = "BSD-2-Clause"
-homepage = "https://github.com/jedisct1/rust-coarsetime"
 repository = "https://github.com/jedisct1/rust-coarsetime"
 categories = ["concurrency", "date-and-time", "os"]
 edition = "2018"
