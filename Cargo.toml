@@ -9,6 +9,7 @@ license = "BSD-2-Clause"
 repository = "https://github.com/jedisct1/rust-coarsetime"
 categories = ["concurrency", "date-and-time", "os"]
 edition = "2018"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [features]
 wasi-abi2 = ["dep:wasi-abi2"]
